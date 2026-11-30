@@ -1316,22 +1316,6 @@ Package: com.himais0giiiin.ytnine
 Version: 1.1.1
 Architecture: iphoneos-arm
 Maintainer: himais0giiiin
-Depends: firmware (>= 6.0)
-Filename: ./com.himais0giiiin.youtubenine_1.1.1_iphoneos-arm.deb
-Size: 1045490
-MD5sum: 7ee6e67dea874fb24d8e318cba39b821
-SHA1: 0630b57a160603cca2bd03cbbd2eee3ad23749f8
-SHA256: 73119c06aff404a211b590597125fffc17cbb89a1154151bdaab84c15c51c2a4
-Section: Multimedia
-Description: The newly redesigned YouTube for iOS 6 - 9.
- The newly redesigned YouTube for iOS 6 - 9.
-Author: himais0giiiin
-Name: YouTubeNine
-
-Package: com.himais0giiiin.ytnine
-Version: 1.1.1
-Architecture: iphoneos-arm
-Maintainer: himais0giiiin
 Installed-Size: 2524
 Depends: firmware (>= 6.0)
 Filename: ./com.himais0giiiin.ytnine_1.1.1_iphoneos-arm.deb
@@ -1344,6 +1328,22 @@ Description: The newly redesigned YouTube for iOS 9.
 Tag: purpose::uikit
 Author: himais0giiiin
 Name: YTNine
+
+Package: com.himais0giiiin.ytnine
+Version: 1.1.1
+Architecture: iphoneos-arm
+Maintainer: himais0giiiin
+Depends: firmware (>= 6.0)
+Filename: ./com.himais0giiiin.youtubenine_1.1.1_iphoneos-arm.deb
+Size: 1045490
+MD5sum: 7ee6e67dea874fb24d8e318cba39b821
+SHA1: 0630b57a160603cca2bd03cbbd2eee3ad23749f8
+SHA256: 73119c06aff404a211b590597125fffc17cbb89a1154151bdaab84c15c51c2a4
+Section: Multimedia
+Description: The newly redesigned YouTube for iOS 6 - 9.
+ The newly redesigned YouTube for iOS 6 - 9.
+Author: himais0giiiin
+Name: YouTubeNine
 
 Package: com.hzapptech.tetris-lite
 Version: 121
@@ -1540,11 +1540,11 @@ Version: 1.7.1
 Architecture: iphoneos-arm
 Maintainer: poetic_folly <poetic_folly@modmyi.com>
 Depends: firmware (>= 5.0), mobilesubstrate, com.chpwn.weeloader, preferenceloader
-Filename: ./tomkids.ncsettings_1.7.1_iphoneos-arm.deb
-Size: 469848
-MD5sum: e165cb7653f3923836b609ef54f15330
-SHA1: e06127303117b9beabf6fe69304e20a56f3f534e
-SHA256: ff99ee1c9dc9f2df97b4b3fc3b095b8f7eff401916830129866b9ad564edbcc4
+Filename: ./com.jamied360.ncsettings_1.7.1_iphoneos-arm.deb
+Size: 469838
+MD5sum: 6f472f4cf6b12e1b19ef28ac0fd47d97
+SHA1: 566fe499d697a809bf3b05572ca0d72c7461a500
+SHA256: dd8f4d64ca86378fe8b98346216983d274b611aa81b3ce572677595f4147fd18
 Section: Addons (NotificationCenter)
 Priority: extra
 Homepage: http://modmyi.com/info/ncsettings.php
@@ -1559,11 +1559,11 @@ Version: 1.7.1
 Architecture: iphoneos-arm
 Maintainer: poetic_folly <poetic_folly@modmyi.com>
 Depends: firmware (>= 5.0), mobilesubstrate, com.chpwn.weeloader, preferenceloader
-Filename: ./com.jamied360.ncsettings_1.7.1_iphoneos-arm.deb
-Size: 469838
-MD5sum: 6f472f4cf6b12e1b19ef28ac0fd47d97
-SHA1: 566fe499d697a809bf3b05572ca0d72c7461a500
-SHA256: dd8f4d64ca86378fe8b98346216983d274b611aa81b3ce572677595f4147fd18
+Filename: ./tomkids.ncsettings_1.7.1_iphoneos-arm.deb
+Size: 469848
+MD5sum: e165cb7653f3923836b609ef54f15330
+SHA1: e06127303117b9beabf6fe69304e20a56f3f534e
+SHA256: ff99ee1c9dc9f2df97b4b3fc3b095b8f7eff401916830129866b9ad564edbcc4
 Section: Addons (NotificationCenter)
 Priority: extra
 Homepage: http://modmyi.com/info/ncsettings.php
@@ -2726,7 +2726,7 @@ Version: 2.0
 Architecture: iphoneos-arm
 Maintainer: Tomkids
 Depends: firmware (>= 5), mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 5.0), firmware (<< 11.0)
-Filename: ./tomkids.App.youtube2.0-tubereplacer2.0-fix.deb
+Filename: ./com.tomkids.youtube2.0fix_2.0_iphoneos-arm.deb
 Size: 10578810
 MD5sum: 0b1b16baead8fd424c47eab121642040
 SHA1: e9cefe4a8a778218b38d88a0a62e489c6a67f181
@@ -2743,7 +2743,7 @@ Version: 2.0
 Architecture: iphoneos-arm
 Maintainer: Tomkids
 Depends: firmware (>= 5), mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 5.0), firmware (<< 11.0)
-Filename: ./com.tomkids.youtube2.0fix_2.0_iphoneos-arm.deb
+Filename: ./tomkids.App.youtube2.0-tubereplacer2.0-fix.deb
 Size: 10578810
 MD5sum: 0b1b16baead8fd424c47eab121642040
 SHA1: e9cefe4a8a778218b38d88a0a62e489c6a67f181
@@ -2854,11 +2854,11 @@ Version: 1.0-1+debug
 Architecture: iphoneos-arm
 Maintainer: tuanem
 Installed-Size: 1444
-Filename: ./com.tuanem.shshchecker_1.0-1+debug_iphoneos-arm.deb
-Size: 420726
-MD5sum: 407a423a7e2b003c3cb8426aec6bcd73
-SHA1: ef3b74e6686b13af31f0f02c9cb3b7d46270a217
-SHA256: 08ab6a5c119891fafff801d0d5400fc8464837311291fe0f86a20d2a6d3a27fe
+Filename: ./com.tuanem.shshchecker_1.0_iphoneos-arm.deb
+Size: 340310
+MD5sum: d893f5ffde5f8a14cbd3537d868f0e3b
+SHA1: e373d21046327e5ab5e7e07cad4fc05e246fc1a8
+SHA256: 6bbe1037e19f0ad951e7241617e549ffe4dc8bbb439d6c902d85c70d3e629d8a
 Section: System
 Description: check SHSH Blobs on Mterminal
 Tag: role::hacker
@@ -2870,11 +2870,11 @@ Version: 1.0-1+debug
 Architecture: iphoneos-arm
 Maintainer: tuanem
 Installed-Size: 1444
-Filename: ./com.tuanem.shshchecker_1.0_iphoneos-arm.deb
-Size: 340310
-MD5sum: d893f5ffde5f8a14cbd3537d868f0e3b
-SHA1: e373d21046327e5ab5e7e07cad4fc05e246fc1a8
-SHA256: 6bbe1037e19f0ad951e7241617e549ffe4dc8bbb439d6c902d85c70d3e629d8a
+Filename: ./com.tuanem.shshchecker_1.0-1+debug_iphoneos-arm.deb
+Size: 420726
+MD5sum: 407a423a7e2b003c3cb8426aec6bcd73
+SHA1: ef3b74e6686b13af31f0f02c9cb3b7d46270a217
+SHA256: 08ab6a5c119891fafff801d0d5400fc8464837311291fe0f86a20d2a6d3a27fe
 Section: System
 Description: check SHSH Blobs on Mterminal
 Tag: role::hacker
@@ -3504,11 +3504,11 @@ Depends: com.saurik.substrate.safemode
 Conflicts: me.devbug.msreloadfix, com.r3pwn.startsubstrate, com.ragemasta.bootstrap
 Breaks: uikittools (<< 1.1.1), com.mywi4 (<= 5.03.2), com.phoenix.pandoracontrols (<= 1.1.0-1), com.intelliborn.intelliscreenx (<= 1.0.110), com.evad3rs.evasi0n7 (<< 0.2)
 Replaces: cycript (<= 0.9.594)
-Filename: ./tomkids.mobilesubstrate_0.9.6301_iphoneos-arm.deb
-Size: 382884
-MD5sum: 7a56f8602e63fc77449d0fdb6b6579c0
-SHA1: 76f49e0d3a601e1c23310412014669284db93359
-SHA256: e6adeb10715fa0bfa8130a24d06de55d0efaaf08afb45c8279b7e19e816d0f57
+Filename: ./mobilesubstrate_0.9.6301_iphoneos-arm.deb
+Size: 382844
+MD5sum: c36a7004897a60ef1e0e37f40a8b93f9
+SHA1: eae5a63f55e0f91504340aa8a20d0b16b09c315d
+SHA256: 489ef2042bee48806d88bc977abfb2ad0d50be4620fd450d8b7dd76aa3611d5f
 Section: System
 Priority: optional
 Description: powerful code insertion platform
@@ -3525,11 +3525,11 @@ Depends: com.saurik.substrate.safemode
 Conflicts: me.devbug.msreloadfix, com.r3pwn.startsubstrate, com.ragemasta.bootstrap
 Breaks: uikittools (<< 1.1.1), com.mywi4 (<= 5.03.2), com.phoenix.pandoracontrols (<= 1.1.0-1), com.intelliborn.intelliscreenx (<= 1.0.110), com.evad3rs.evasi0n7 (<< 0.2)
 Replaces: cycript (<= 0.9.594)
-Filename: ./mobilesubstrate_0.9.6301_iphoneos-arm.deb
-Size: 382844
-MD5sum: c36a7004897a60ef1e0e37f40a8b93f9
-SHA1: eae5a63f55e0f91504340aa8a20d0b16b09c315d
-SHA256: 489ef2042bee48806d88bc977abfb2ad0d50be4620fd450d8b7dd76aa3611d5f
+Filename: ./tomkids.mobilesubstrate_0.9.6301_iphoneos-arm.deb
+Size: 382884
+MD5sum: 7a56f8602e63fc77449d0fdb6b6579c0
+SHA1: 76f49e0d3a601e1c23310412014669284db93359
+SHA256: e6adeb10715fa0bfa8130a24d06de55d0efaaf08afb45c8279b7e19e816d0f57
 Section: System
 Priority: optional
 Description: powerful code insertion platform
