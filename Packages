@@ -1394,10 +1394,10 @@ Maintainer: iHacksRepo <noreply@ihacksrepo.com>
 Conflicts: com.ihacksrepo.ihacksreposecurity, com.ihacksrepo.ihrrepoicons, com.ihacksrepo.repoprep, com.ihacksrepo.reposicon, com.ihacksrepo.repoicons
 Replaces: com.ihacksrepo.ihacksreposecurity, com.ihacksrepo.ihrrepoicons, com.ihacksrepo.repoprep, com.ihacksrepo.reposicon, com.ihacksrepo.repoicons
 Filename: ./com.ihacksrepo.reposetupfiles_2.0_iphoneos-arm.deb
-Size: 296886
-MD5sum: 5bad1cdef1d7665a7cd42403f820b91b
-SHA1: 244cffa3ac446f2a286bd06b99cb218612658cf2
-SHA256: 727dc8e9e04f571d7298eab8ceb0de37f56555ad041d7eeb05312c9699924977
+Size: 296882
+MD5sum: 12fcb545885516bb1c2c9c99951906d2
+SHA1: 8b6c9d2aeb23d9868c4d3e6287d74ea738ba677c
+SHA256: 03c6672d4710c5d1d362c6ef87096a8dcefacfe75472bc69febf1ce4beeb8738
 Section: IHR
 Homepage: http://ihacksrepo.com
 Description: This file is to setup the repo completely with all missing section icons, repo icons and more
@@ -1560,10 +1560,10 @@ Architecture: iphoneos-arm
 Maintainer: poetic_folly <poetic_folly@modmyi.com>
 Depends: firmware (>= 5.0), mobilesubstrate, com.chpwn.weeloader, preferenceloader
 Filename: ./com.jamied360.ncsettings_1.7.1_iphoneos-arm.deb
-Size: 469838
-MD5sum: 6f472f4cf6b12e1b19ef28ac0fd47d97
-SHA1: 566fe499d697a809bf3b05572ca0d72c7461a500
-SHA256: dd8f4d64ca86378fe8b98346216983d274b611aa81b3ce572677595f4147fd18
+Size: 469866
+MD5sum: a09a306f2f159a968e280c9f40e7a2bd
+SHA1: 276d84d0eb54c9a2e308f14c058e342bd9b98779
+SHA256: fc473da4cf8374645c961d25f01b2e236d8d14c4fc15d51c19036267ff8756af
 Section: Addons (NotificationCenter)
 Priority: extra
 Homepage: http://modmyi.com/info/ncsettings.php
@@ -1602,6 +1602,29 @@ Section: Terminal Support
 Description: Clutch is a high-speed iOS decryption tool. It is used for decrypting apps currently installed and usable on the device.
 Author: KJCracks <unknown@unknown.com>
 Name: Clutch 2.0.4
+
+Package: com.kzlvn.lqg27ios6
+Version: 1.0.6
+Architecture: iphoneos-arm
+Maintainer: KzlVN
+Depends: firmware (>= 6.0), firmware (<< 7.0), mobilesubstrate, winterboard, libactivator, com.a3tweaks.flipswitch, preferenceloader
+Recommends: com.codethemed.iconbundles
+Conflicts: com.kzlvn.lqg27ios6.test, local.ios27.4s.theme, local.ios27.lockscreen, local.ios27.controlcenter, net.kzlvn.dock27preview, net.kzlvn.docktall, net.kzlvn.dock27
+Replaces: com.kzlvn.lqg27ios6.test, local.ios27.4s.theme, local.ios27.lockscreen, local.ios27.controlcenter, net.kzlvn.dock27preview
+Filename: ./com.kzlvn.lqg27ios6_1.0.6_iphoneos-arm.deb
+Size: 20680510
+MD5sum: a97181b31494c4022952e86e46184f21
+SHA1: 8523fe4fd6fc85af06edf14ca400745a3148a329
+SHA256: f13a6b08dd6fcd5783fe0a8eab95095bf5a390a392d4bdf4bbf56811e921b2b4
+Section: Themes
+Homepage: https://kzlvn.blogspot.com
+Description: Glass 27 for iOS 6
+ iPhone 4 / 4s / 5 now available.
+ iPod touch 4 / iPhone 3GS coming soon.
+ .
+ Includes icons, wallpapers, LockUI, Control Center, Notification Center and Glass Dock.
+Author: KzlVN
+Name: Kzl Glass 27 for IOS6
 
 Package: com.linusyang.ytbnoad
 Version: 0.1
@@ -4369,6 +4392,41 @@ Depiction: https://conbangtvlegacy.github.io/repo/depiction.html
 Icon: file:///Applications/ConBangTV.app/Icon@2x.png
 Name: Côn Bằng TV Legacy
 
+Package: vn.conbangtv.legacy
+Version: 0.6.9
+Architecture: iphoneos-arm
+Maintainer: Côn Bằng TV Legacy
+Installed-Size: 13512
+Depends: firmware (>= 5.0), uikittools
+Filename: ./vn.conbangtv.legacy_0.6.9_iphoneos-arm.deb
+Size: 6713608
+MD5sum: 0d12cc8abdfb1731cfbd9bc64e253967
+SHA1: 9a14c1ac20dfb50997bff61dee8382572918422e
+SHA256: 92e09eab1e377cf35ea7e0dd908075d599a7bbac8554f9e497bff13894807597
+Section: Multimedia
+Homepage: https://repo.caominh.net/conbangtv/
+Description: Xem phim tu nhieu trang phim, gom ve mot trang chu - Con Bang TV cho iPhone / iPad iOS 5 / iOS 6. Tu cap nhat, dong bo voi tivi.
+Author: Côn Bằng TV Legacy
+Depiction: https://conbangtvlegacy.github.io/repo/depiction.html
+Icon: file:///Applications/ConBangTV.app/Icon@2x.png
+Name: Côn Bằng TV Legacy
+
+Package: vn.deplaocongnghe.depweather
+Version: 1.2.1
+Architecture: iphoneos-arm
+Maintainer: deplaocongnghe.com
+Installed-Size: 384
+Depends: firmware (>= 6.1.3), firmware (<< 6.1.4), mobilesubstrate
+Filename: ./vn.deplaocongnghe.depweather_1.2.1_iphoneos-arm.deb
+Size: 191512
+MD5sum: 606c58ad15249d71f2a39a5f8d371abf
+SHA1: 2ab17cdc8c20bba63b8410e26b41088331c3685b
+SHA256: 7ead1e54a410f6af03ff7fe6af11b320be595815fff997d9f42766d709891538
+Section: Utilities
+Description: Ung dung thoi tiet cho iOS 6: nhiet do hien tai, du bao theo gio va 7 ngay, nhieu thanh pho, vi tri GPS, the thoi tiet tren man hinh khoa. Du lieu Open-Meteo.
+Author: deplaocongnghe.com
+Name: DepWeather
+
 Package: vn.dinhle.tweaks.saybye
 Version: 2.0.0-1+debug
 Architecture: iphoneos-arm
@@ -4384,6 +4442,23 @@ Section: Tweaks
 Description: Show a customizable hello alert inside Settings on iOS 5 to 8.
 Author: TomKids
 Name: Đình Lê Say Bye
+
+Package: vn.grammusic.app
+Version: 1.1.3
+Architecture: iphoneos-arm
+Maintainer: GramMusic
+Installed-Size: 7312
+Depends: firmware (>= 5.0), mobilesubstrate, preferenceloader
+Filename: ./vn.grammusic.app_1.1.3_iphoneos-arm.deb
+Size: 3346148
+MD5sum: d4e102a52ad94d650d425657902896c8
+SHA1: 528a7092abf7c07f9bc86af6e9fb39c61f35f2bf
+SHA256: 82f6688127f976b26202ae6d5e0c2884645618f82a06e53db9173d03d3a6ff34
+Section: Multimedia
+Description: Nghe nhac Telegram tren iOS 5 / 6: FLAC, loi bai hat, dieu khien tren man hinh khoa (khong chinh thuc)
+Author: GramMusic
+Icon: file:///Applications/GramMusic.app/Icon@2x.png
+Name: GramMusic
 
 Package: vn.gsm.apploader
 Version: 1.0
@@ -5105,6 +5180,23 @@ Description: Fixes Google search on iOS 6
 Author: Victor
 Name: GoogleFix
 
+Package: vn.roza.app
+Version: 1.7.3
+Architecture: iphoneos-arm
+Maintainer: Roza
+Installed-Size: 8716
+Depends: firmware (>= 5.0), mobilesubstrate
+Filename: ./vn.roza.app_1.7.3_iphoneos-arm.deb
+Size: 4754820
+MD5sum: 2d99dbeb6e5e1b34a2fb05bae8e41148
+SHA1: 614d87e1b84325b0a2801a9b015990e3b02c7c2e
+SHA256: bfb36fa9461b8956429ab60e8bbb7ee15e4a4aa388e8d22dc773799862a99661
+Section: Social
+Description: Nhan tin Zalo tren iPhone / iPad iOS 5 / iOS 6 (ung dung khong chinh thuc, dang nhap nhu Zalo Web).
+Author: Roza
+Icon: file:///Applications/Roza.app/Icon@2x.png
+Name: Roza
+
 Package: vn.tomkids.repoicon
 Version: 1.0.2
 Architecture: iphoneos-arm
@@ -5167,6 +5259,44 @@ Section: Tweaks
 Description: Show a customizable hello alert inside Settings on iOS 5 to 8.
 Author: TomKids
 Name: TomKids Say Hi
+
+Package: vn.tubemini.float
+Version: 0.8.0
+Architecture: iphoneos-arm
+Maintainer: TubeMini <https://github.com/TubeMini>
+Installed-Size: 76
+Depends: mobilesubstrate, firmware (>= 6.0), vn.tubemini.io (>= 0.8.0)
+Filename: ./vn.tubemini.float_0.8.0_iphoneos-arm.deb
+Size: 16590
+MD5sum: db6cd5bbc5eceec2f41e61054fa08c4e
+SHA1: 5c1302ed6ee9a5a4a7e6644b25161229dedf7f19
+SHA256: 40b849ea05d2e46286ce2cae86aa1259ad2b106d31264807d29ad08e540d6023
+Section: Tweaks
+Homepage: https://tubemini.github.io/
+Description: Hinh trong hinh (PiP) cho TubeMini tren iOS 6 - 8: dang xem video, bam "Hinh noi" - video thanh khung nho noi tren man hinh chinh va app khac. Cham khung de mo lai TubeMini, cham hai lan de doi co. SpringBoard khoi dong lai sau khi cai.
+Author: TubeMini <https://github.com/TubeMini>
+Depiction: https://tubemini.github.io/cydia/depiction/
+Icon: https://tubemini.github.io/cydia/icon.png
+Name: TubeMini - Hình nổi
+
+Package: vn.tubemini.io
+Version: 1.5.2
+Architecture: iphoneos-arm
+Maintainer: TubeMini <https://github.com/TubeMini>
+Installed-Size: 1932
+Depends: firmware (>= 5.0)
+Filename: ./vn.tubemini.io_1.5.2_iphoneos-arm.deb
+Size: 932850
+MD5sum: 074741c5aea4b9bdf13070f7d1528c8c
+SHA1: cada3ed6d7817223a77ec2eb27cddc127aaeaac3
+SHA256: 9047ab66c7f00f81eda1378eedb5085f74f562b5931646712ba4af62178549f9
+Section: Multimedia
+Homepage: https://repo.caominh.net/tubemini/
+Description: Ung dung YouTube cho iPad va iPhone iOS 5 - 8. Dang ky dia chi may chu qua bot Telegram @tube_mini_bot.
+Author: TubeMini <https://github.com/TubeMini>
+Depiction: https://tubemini.github.io/cydia/depiction/
+Icon: file:///Applications/TubeMini.app/Icon-114.png
+Name: TubeMini
 
 Package: winterboard
 Version: 0.9.3919
