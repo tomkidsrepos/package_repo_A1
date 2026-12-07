@@ -1394,10 +1394,10 @@ Maintainer: iHacksRepo <noreply@ihacksrepo.com>
 Conflicts: com.ihacksrepo.ihacksreposecurity, com.ihacksrepo.ihrrepoicons, com.ihacksrepo.repoprep, com.ihacksrepo.reposicon, com.ihacksrepo.repoicons
 Replaces: com.ihacksrepo.ihacksreposecurity, com.ihacksrepo.ihrrepoicons, com.ihacksrepo.repoprep, com.ihacksrepo.reposicon, com.ihacksrepo.repoicons
 Filename: ./com.ihacksrepo.reposetupfiles_2.0_iphoneos-arm.deb
-Size: 296882
-MD5sum: 12fcb545885516bb1c2c9c99951906d2
-SHA1: 8b6c9d2aeb23d9868c4d3e6287d74ea738ba677c
-SHA256: 03c6672d4710c5d1d362c6ef87096a8dcefacfe75472bc69febf1ce4beeb8738
+Size: 296888
+MD5sum: 05506b0a5e354e356ac5a9173a38c4e9
+SHA1: 7e9e5d9902f252218c4965b02a63c6973ed90483
+SHA256: 5e1bd4abee68beedc91885afec59090fbf799ce0c99631b9f073e946d0b7428c
 Section: IHR
 Homepage: http://ihacksrepo.com
 Description: This file is to setup the repo completely with all missing section icons, repo icons and more
@@ -1625,6 +1625,20 @@ Description: Glass 27 for iOS 6
  Includes icons, wallpapers, LockUI, Control Center, Notification Center and Glass Dock.
 Author: KzlVN
 Name: Kzl Glass 27 for IOS6
+
+Package: com.kzlvn.lqg27ios6.weather
+Version: 1.0.1
+Architecture: iphoneos-arm
+Maintainer: KzlVN
+Depends: firmware (>= 6.0), firmware (<< 7.0), mobilesubstrate, preferenceloader, com.kzlvn.lqg27ios6 (>= 1.0.5) | com.kzlvn.lqg27ios6.test (>= 1.0.9.4)
+Filename: ./com.kzlvn.lqg27ios6.weather_1.0.1_iphoneos-arm.deb
+Size: 22700
+MD5sum: fb4deb0126aeac4619a126a93052d320
+SHA1: 2835dbecb3191639246f729552dab7c0c808ebd1
+SHA256: 7c76b986197a69338d190422fc1fc137459ec61b531dd91ab505cbbcb91a668b
+Section: Tweaks
+Description: Weather data add-on for Glass 27 on iOS 6.
+Name: Kzl Glass 27 Weather
 
 Package: com.linusyang.ytbnoad
 Version: 0.1
@@ -3633,6 +3647,39 @@ Author: Linus Yang, Karen/あけみ <karen@akemi.ai>
 Depiction: https://cydia.akemi.ai/?page/net.angelxwind.appsyncunified
 Name: AppSync Unified
 
+Package: net.nekokawa.antennacustomizer
+Version: 0.5.2-9+debug
+Architecture: iphoneos-arm
+Maintainer: nekokawa
+Installed-Size: 440
+Depends: mobilesubstrate (>= 0.9.5000), net.nekokawa.foundation, firmware (>= 3.0), preferenceloader
+Conflicts: com.mirrordev.fakecarrier, com.phoenix.bars, com.nspwn.fakeoperator
+Filename: ./net.nekokawa.antennacustomizer_0.5.2-9+debug_iphoneos-arm.deb
+Size: 34550
+MD5sum: f5acf3440ebfef6d7af0b7680d622fab
+SHA1: 251a237d8dfbe6c15c2ee61cece5e22f84c7d675
+SHA256: aa75dad61c98d532a182274cb84435584e63904cc3e6450fc539cd3a99e41a32
+Section: Tweaks
+Description: Fully Customizable Antenna Bar Tweak for iPhone OS 3 ~ 10!
+Author: nekokawa
+Name: AntennaCustomizer
+
+Package: net.nekokawa.foundation
+Version: 0.0.1-7+debug
+Architecture: iphoneos-arm
+Maintainer: nekokawa
+Installed-Size: 188
+Filename: ./net.nekokawa.foundation_0.0.1-7+debug_iphoneos-arm.deb
+Size: 12850
+MD5sum: b3c26a1876a4633bd6f92e6312ccbad8
+SHA1: 6d9f7275f6023ccade5df4ff2a163241e7191424
+SHA256: 87e7fa65667cdb20ea70510f4918cdf011d8b728a4d0d64a6c9028070d69d4e0
+Section: System
+Description: iOS Framework to Smooth for Tweak development
+Tag: role::developer
+Author: nekokawa
+Name: NekokawaFoundation
+
 Package: openssh
 Version: 6.7p1-13
 Architecture: iphoneos-arm
@@ -5179,6 +5226,23 @@ Section: Tweak
 Description: Fixes Google search on iOS 6
 Author: Victor
 Name: GoogleFix
+
+Package: vn.roza.app
+Version: 1.7.1
+Architecture: iphoneos-arm
+Maintainer: Roza
+Installed-Size: 8700
+Depends: firmware (>= 5.0), mobilesubstrate
+Filename: ./vn.roza.app_1.7.1_iphoneos-arm.deb
+Size: 4753662
+MD5sum: 6034f6e8390f3585488869ad5e07c68e
+SHA1: 0f45e8c8ef44ee4dc25d163cc4546189ce448c12
+SHA256: 7f9d0bb6944f8fde5bee676e496a1f7c193842171dc242c1b8aebb7105ceb9c0
+Section: Social
+Description: Nhan tin Zalo tren iPhone / iPad iOS 5 / iOS 6 (ung dung khong chinh thuc, dang nhap nhu Zalo Web).
+Author: Roza
+Icon: file:///Applications/Roza.app/Icon@2x.png
+Name: Roza
 
 Package: vn.roza.app
 Version: 1.7.3
