@@ -5251,10 +5251,10 @@ Maintainer: Roza
 Installed-Size: 8716
 Depends: firmware (>= 5.0), mobilesubstrate
 Filename: ./vn.roza.app_1.7.3_iphoneos-arm.deb
-Size: 4754820
-MD5sum: 2d99dbeb6e5e1b34a2fb05bae8e41148
-SHA1: 614d87e1b84325b0a2801a9b015990e3b02c7c2e
-SHA256: bfb36fa9461b8956429ab60e8bbb7ee15e4a4aa388e8d22dc773799862a99661
+Size: 4754784
+MD5sum: e3577b94f0a01311b9d2301d237a70e9
+SHA1: a3221d8c98f15b3e1e42b25343708b19ca6f777a
+SHA256: 66747f60afdf9d7c6c1d9939a28dbbbd35278915cb6086857bf799552e4ca860
 Section: Social
 Description: Nhan tin Zalo tren iPhone / iPad iOS 5 / iOS 6 (ung dung khong chinh thuc, dang nhap nhu Zalo Web).
 Author: Roza
