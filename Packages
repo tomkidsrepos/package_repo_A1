@@ -4215,6 +4215,22 @@ Description: Game Thung cho ios thap from Hung Ga
 Author: Converted ipa to deb by Tomkids's tool
 Name: Games Thùng-HNC
 
+Package: tomkids.mergedeb.ios6
+Version: 1.6
+Architecture: iphoneos-arm
+Maintainer: Tomkids Collected
+Depends: firmware (>= 6.0), firmware (<< 7.0), mobilesubstrate, preferenceloader, com.kzlvn.lqg27ios6 (>= 1.0.5) | com.kzlvn.lqg27ios6.test (>= 1.0.9.4), winterboard, libactivator, com.a3tweaks.flipswitch, firmware (>= 5.0), firmware (>= 6.1.3), firmware (<< 6.1.4), vn.tubemini.io (>= 0.8.0), uikittools, firmware (>= 2.0), firmware (<< 13.0), mobilesubstrate (>= 0.9.5000), firmware (<< 11.0), firmware (<= 10.3.4)
+Filename: ./tomkids.mergedeb.ios6.deb
+Size: 46906718
+MD5sum: 121c58af92402aaae8fb7bfd24d987a1
+SHA1: 85162e1f5b44ce2dadd0d9a02fb631f909f16013
+SHA256: 551217d342b3f0e3a3dc13ec05d1cfb709e3e671da97703998cddd52bc36e3d2
+Section: Tuy Chinh
+Description: Cai: Theme IOS 27; Roza; DepWeather; Grammusic; Tubemini; Con Bang TV; Tiktak+; Fix FB; Fix AppStore
+ Cai: Theme IOS 27; Roza; DepWeather; Grammusic; Tubemini; Con Bang TV; Tiktak+; Fix FB; Fix AppStore
+Author: Tomkids Collected
+Name: Cai cac Tweak tuy bien can thiet cho IOS 6
+
 Package: tomkids.nhaccuatui
 Version: 5.3.1
 Architecture: iphoneos-arm
