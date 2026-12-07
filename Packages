@@ -2549,6 +2549,21 @@ Description: iocaste untether for iOS 9.3.5/6
 Author: staturnz
 Name: iocaste untether
 
+Package: com.theme27forios6.tweak
+Version: 1.06
+Architecture: iphoneos-arm
+Maintainer: Pham Van Ninh
+Depends: firmware (>= 6.0), firmware (<< 7.0), mobilesubstrate, preferenceloader, com.kzlvn.lqg27ios6 (>= 1.0.5) | com.kzlvn.lqg27ios6.test (>= 1.0.9.4), winterboard, libactivator, com.a3tweaks.flipswitch
+Filename: ./Tomkids.kzlvn.theme27ios6_1.0.6_iphoneos-arm.deb
+Size: 20698314
+MD5sum: 45cd270d735780589f54e18fbdb7c12c
+SHA1: 923fe8a439b3cbbe1ec938df62920f8f7517daab
+SHA256: 699223d1b5a37a41fcfd560eb48920167e212285dde32156aa88df6477aaf59a
+Description: Cai giao diện IOS27 cho IOS6
+ Cai giao diện IOS27 cho IOS6
+Author: Pham Van Ninh
+Name: Giao dien IOS27 cho IOS6
+
 Package: com.thireus.apt-ca-certificates-config
 Version: 1.0.2
 Architecture: iphoneos-arm
