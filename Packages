@@ -796,10 +796,10 @@ Maintainer: BigBoss <bigboss@thebigboss.org>
 Installed-Size: 10240
 Depends: mobilesubstrate, firmware (>= 2.0), firmware (<< 13.0)
 Filename: ./codes.wilma24.spotifix_0.1.48-1_iphoneos-arm.deb
-Size: 5864410
-MD5sum: b2efb08d978391ffe576f2b253313727
-SHA1: ff6008f6948b26dbb1bae22a4d71a9614b549d17
-SHA256: 47f1c0df60f48d0b1d1ad812b820b2842b1fe1a90023462f132f5678df2529dd
+Size: 5864326
+MD5sum: 4ad6e160267e25dfade8a7531323b904
+SHA1: d4f6a794e41105466abea86a4f229d58371cb736
+SHA256: f9e0bd114909a6157cfcfaf53c481c646c0d8dff4be82be4fa81bbac416f2f6f
 Section: Tweaks
 Priority: optional
 Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=euphoraDp
@@ -1081,6 +1081,29 @@ Description: Clean-room iOS 6 keyboard theming engine compatible with classic Co
 Author: CleanRoom
 Name: ColorKeyboard (iOS 6 Clean Room)
 
+Package: com.collab.receiveany
+Version: 1.0.2
+Architecture: iphoneos-arm
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 120
+Depends: firmware (>= 5.0), mobilesubstrate
+Conflicts: com.danyl.attacher
+Replaces: com.danyl.attacher
+Filename: ./com.collab.receiveany_1.0.2_iphoneos-arm.deb
+Size: 50880
+MD5sum: 34cf61066d6df80f6f5474eb84065ed1
+SHA1: 72acc90fa1eeacc5f1b4b744718374ba49bd1236
+SHA256: 2d91ef72d45dcd98bd2f11fe0758727c95c96b7f15ceac8e9521aba574809d0e
+Section: Tweaks
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=receiveanyDp
+Description: Receive all file types over iMessage; for use with SendAny or Messages for OS X
+Tag: purpose::extension
+Author: nikos and rpetrich <nikos.sokin@live.com>
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=receiveanyDp
+Dev: rpetrich
+Name: ReceiveAny
+Sponsor: thebigboss.org <http://thebigboss.org>
+
 Package: com.coolbooter.cbuntether
 Version: 1.0-release
 Architecture: iphoneos-arm
@@ -1312,6 +1335,26 @@ Author: Malcolm Hall <repo@hackyouriphone.org>
 Depiction: http://repo.hackyouriphone.org/depiction/depiction.php?filename=sleepfx
 Name: SleepFX
 
+Package: com.himais0giiiin.twenabler
+Version: 0.2.1
+Architecture: iphoneos-arm
+Maintainer: himais0giiiin
+Installed-Size: 500
+Depends: mobilesubstrate, preferenceloader
+Filename: ./com.himais0giiiin.twenabler_0.2.1_iphoneos-arm.deb
+Size: 109904
+MD5sum: 8f6e7aa5128d6f9ba4d2dd63e18f0782
+SHA1: fd458267a60ea471260f90cb0559372f38104499
+SHA256: c5952ef4ed6457e5feb945a8ff098730240e524181b6bb548dad487e094ddf88
+Section: Tweaks
+Homepage: https://github.com/himais0giiiin/TweetEnabler
+Description: Restores tweeting, likes and retweets in Twitter for iPhone 7.29.1
+Tag: purpose::extension, compatible::ios9
+Author: himais0giiiin
+Depiction: https://cydia.himais0giiiin.com/depictions/com.himais0giiiin.twenabler.html
+Name: TweetEnabler
+Sileodepiction: https://cydia.himais0giiiin.com/depictions/com.himais0giiiin.twenabler.json
+
 Package: com.himais0giiiin.ytnine
 Version: 1.1.1
 Architecture: iphoneos-arm
@@ -1518,6 +1561,24 @@ Author: isoftcom.com <isoftteamsupport@gmail.com>
 Dev: isoftru
 Name: Bochs (Win95 for iPhone)
 
+Package: com.itsallexb.oldsend
+Version: 2.0
+Architecture: iphoneos-arm
+Maintainer: itsAllexB
+Depends: firmware (>= 6.0), firmware (<< 7.0), mobilesubstrate
+Conflicts: com.lihaoyun6.oldsend
+Replaces: com.lihaoyun6.oldsend
+Filename: ./com.itsallexb.oldsend_2.0_iphoneos-arm.deb
+Size: 925504
+MD5sum: 7dae1d3c9e96ccc512a6c2afd7e900e1
+SHA1: 9c2b32644fa34ac3b546bf91a67e4b1b14135899
+SHA256: 6ee6276a392f838b6db34abe183ec567b456bd99d6a8a31b975464035d0d0859
+Section: Utilities
+Priority: optional
+Description: LocalSend-compatible file transfer for old iPhones. itsAllexB's version 2.0 for iOS 6 (armv7), based on OldSend by lihaoyun6: sends to LocalSend on desktop again, live transfer screen, OldSend in the share sheet of every app, optional background service, Retina artwork.
+Author: lihaoyun6
+Name: OldSend
+
 Package: com.ixmoe.1pwn.veteris
 Version: 2.1.1
 Architecture: iphoneos-arm
@@ -1560,10 +1621,10 @@ Architecture: iphoneos-arm
 Maintainer: poetic_folly <poetic_folly@modmyi.com>
 Depends: firmware (>= 5.0), mobilesubstrate, com.chpwn.weeloader, preferenceloader
 Filename: ./com.jamied360.ncsettings_1.7.1_iphoneos-arm.deb
-Size: 469866
-MD5sum: a09a306f2f159a968e280c9f40e7a2bd
-SHA1: 276d84d0eb54c9a2e308f14c058e342bd9b98779
-SHA256: fc473da4cf8374645c961d25f01b2e236d8d14c4fc15d51c19036267ff8756af
+Size: 469840
+MD5sum: 6f52accbb42962d14c7309f02e61d33f
+SHA1: e657842940c21b2d4c274427f6b7bf618d838559
+SHA256: 4dfb2bbedef3f8096f3f37d96a83e7a93d21ce97cce28084d4b78e3449f89b96
 Section: Addons (NotificationCenter)
 Priority: extra
 Homepage: http://modmyi.com/info/ncsettings.php
@@ -2398,10 +2459,10 @@ Maintainer: samcejko
 Installed-Size: 2120
 Depends: firmware (>= 6.0), firmware (<< 11.0)
 Filename: ./com.samcejko.tikieplus_0.5.1_iphoneos-arm.deb
-Size: 1212144
-MD5sum: b53295c8d12fea43ee56241ab9125752
-SHA1: 7790ec02520570d56107e2ab7d45eb8599d25540
-SHA256: 5e1d8431d67798b159393b8e3047d11db66cd5368360698493fb60a941686595
+Size: 1212152
+MD5sum: a61f1e1c7700e58aba56eec31b4c494f
+SHA1: 4daffcffb4d1abe3a39d086f46254cc7bced1c23
+SHA256: 477ca6d86d716d1b243543c3a779fbe453b5631b0ed4842ebae683d5c1058345
 Section: Multimedia
 Description: Direct TikTok viewer with Explore, public profiles, video and photo playback, comments, saved posts and verified local session import. No helper server required; some TikTok account/search endpoints may be unavailable.
 Author: samcejko
@@ -2438,6 +2499,22 @@ Section: Multimedia
 Description: Twitch client for iOS 5–10 (universal): live streams, videos, clips and chat
 Author: samcejko
 Name: Twitcher
+
+Package: com.samcejko.vidbox
+Version: 0.1.6
+Architecture: iphoneos-arm
+Maintainer: samcejko
+Installed-Size: 1180
+Depends: firmware (>= 5.0), firmware (<< 11.0)
+Filename: ./com.samcejko.vidbox_0.1.6_iphoneos-arm.deb
+Size: 662286
+MD5sum: fb18424af5f42009f9756a24fb5204f4
+SHA1: 53c027b19a8447867662648bc3cceca941b756af
+SHA256: dbbc3cbf5daeb9627b8bca76a1fff0b7600f26c8e3daa2a4f7245ce0a256d2b2
+Section: Multimedia
+Description: Native Vidbox client for classic iOS.
+Author: samcejko
+Name: Vidbox
 
 Package: com.saurik.afc2d
 Version: 1.2
@@ -3043,10 +3120,10 @@ Installed-Size: 204
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Conflicts: com.skyglow.itunesstorex, net.nekokawa.appstorefix
 Filename: ./com.victorlobe.appstorefix_3.1.2_iphoneos-arm.deb
-Size: 115162
-MD5sum: 9c700d58e836efb169679b8dbe14368a
-SHA1: c5f95eb0a71a93b7a74181382f4938270dee8a59
-SHA256: 64925b53513cb79eeadb15d7f99fb34b848aa54affb321bf9409067425ea3676
+Size: 115172
+MD5sum: 7f737e6dec5e16ad3de41bb201cf9ef9
+SHA1: 5ec50f11b6dc73633ac56c4fce7147d348fac01a
+SHA256: 046dabdcd30e801e786de45467feb87945dc843cd0d1c9ced7592b3a6f597ae2
 Section: Tweaks
 Description: Fixes the App Store, iTunes Store, iBooks and Podcasts on iOS 3,5 and 6!
 Author: Victor <contact@victorlobe.me>
@@ -3078,10 +3155,10 @@ Maintainer: Victor
 Installed-Size: 400
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Filename: ./com.victorlobe.googlefix_2.0.1_iphoneos-arm.deb
-Size: 138216
-MD5sum: 229b99b0f7176c2b44ce87640a9371b3
-SHA1: 068e0ff076c7752039e732f35bfce2c7411c3521
-SHA256: 3015c360234f31dd698eebf52a66f0df5d23951c925a266e6fd2376fc467f3c4
+Size: 138214
+MD5sum: ae0d8527727839d90a3186dc05e86c2b
+SHA1: d52c502d0ef63172e959e36c295dd5675f9b9429
+SHA256: 0d54d5e6632e74c4b9d4638d1572d0389a0d8df6efacb6aa27c829f545475047
 Section: Tweaks
 Description: Fixes Google on iOS 6
 Author: Victor
@@ -3096,10 +3173,10 @@ Maintainer: Victor <contact@victorlobe.me>
 Installed-Size: 1884
 Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0)
 Filename: ./com.victorlobe.icloudmailfix_2.0.3_iphoneos-arm.deb
-Size: 906168
-MD5sum: 47d2a688283f4c3d72e6583d06a55ac8
-SHA1: a8401c849ca53347f987f50efc3defd1801bdb57
-SHA256: ab0e738c886bf3f508519b3bbd76ba039496f5be1cb17903eb82f1176a11859a
+Size: 906160
+MD5sum: beead6b287e6915e5b9fb7dc1d413e9b
+SHA1: e6d43b4637f81f382258e0622f110a6b5e7a3c82
+SHA256: 70819af1e66d7a4749e68cacd5052b58eca5db4e0f66d14e9e37794066d9b8f1
 Section: Tweaks
 Priority: optional
 Description: Fix iCloud Mail and Notes!
@@ -3331,6 +3408,26 @@ Author: Preloading <me@preloading.dev>
 Depiction: https://cydia.preloading.dev/depictions/tubereplacer/1.0/
 Icon: file:///Library/PreferenceBundles/TubeReplacerPrefs.bundle/icon@full.png
 Name: TubeReplacer
+
+Package: dev.preloading.tubereplacer
+Version: 2.0.486
+Architecture: iphoneos-arm
+Maintainer: Preloading <me@preloading.dev>
+Installed-Size: 7068
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 5.0), firmware (<< 15.0)
+Conflicts: bag.xml.tuberepair
+Filename: ./dev.preloading.tubereplacer_2.0.486_iphoneos-arm.deb
+Size: 2820276
+MD5sum: 99c8926fbd88f15f4627c3d972372766
+SHA1: 6a71b61f01b6e5db28f736791d075273acebedbc
+SHA256: 80169beb7713a610a286e3611c81ba510bca8a6811cca76a17548515e6837dde
+Section: Tweaks
+Homepage: https://cydia.preloading.dev/depictions/tubereplacer/1.0/
+Description: A fix for YouTube with sign-in. Icon by aidenlovesstuff, original author is preloading
+Author: memeguyonyt
+Depiction: https://cydia.preloading.dev/depictions/tubereplacer/1.0/
+Icon: file:///Library/PreferenceBundles/TubeReplacerPrefs.bundle/icon@full.png
+Name: TubeReplacer+
 
 Package: dpkg
 Version: 1.18.10-12
@@ -3670,10 +3767,10 @@ Installed-Size: 440
 Depends: mobilesubstrate (>= 0.9.5000), net.nekokawa.foundation, firmware (>= 3.0), preferenceloader
 Conflicts: com.mirrordev.fakecarrier, com.phoenix.bars, com.nspwn.fakeoperator
 Filename: ./net.nekokawa.antennacustomizer_0.5.2-9+debug_iphoneos-arm.deb
-Size: 34550
-MD5sum: f5acf3440ebfef6d7af0b7680d622fab
-SHA1: 251a237d8dfbe6c15c2ee61cece5e22f84c7d675
-SHA256: aa75dad61c98d532a182274cb84435584e63904cc3e6450fc539cd3a99e41a32
+Size: 34552
+MD5sum: 76a8f8ff1ede20b8a43de62596e5db72
+SHA1: 986a26a4e18c582338d62760efa8ec23599711ba
+SHA256: df2f5d2a51f20958e656d9ba57169ef7eb1886f628e3f0c4e2764ebb7d2c5b94
 Section: Tweaks
 Description: Fully Customizable Antenna Bar Tweak for iPhone OS 3 ~ 10!
 Author: nekokawa
@@ -3982,6 +4079,27 @@ Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=sbsettings
 Dev: bigboss
 Name: sbsettingstoggles
 Sponsor: thebigboss.org <http://thebigboss.org>
+
+Package: tech.loveisinthe.dipolshare
+Version: 1.1.1
+Architecture: iphoneos-arm
+Maintainer: Oleh Bespalov
+Installed-Size: 11264
+Depends: firmware (>= 4.2), firmware (<= 6.1.6)
+Filename: ./tech.loveisinthe.dipolshare_1.1.1_iphoneos-arm.deb
+Size: 6371538
+MD5sum: 78390f2d5069e9c9d1da9c0961dce3bd
+SHA1: 5f4e7c133c929f37bd9cd5801a6834bf15848ee7
+SHA256: 05bbca875e877e04e6c36329650e215c4c64615c7d5af4e0c30de0807280eea8
+Section: Utilities
+Homepage: https://dipolshare.loveisinthe.tech/
+Description: Modern file sharing for classic iOS.
+ Share photos, videos, and clipboard content over Wi-Fi with devices
+ running LocalSend on iOS, Android, Windows, Linux, and macOS.
+Author: Oleh Bespalov - Love is in the Tech
+Depiction: http://cydia.loveisinthe.tech/depictions/dipolshare/
+Icon: https://dipolshare.loveisinthe.tech/assets/app-icon.png
+Name: DipolShare
 
 Package: themesettings
 Version: 1.0.0
@@ -4432,6 +4550,23 @@ Depiction: https://github.com/tomkidss/cydia
 Name: BáoMới v240117.2200.01 (iOS 6.0)
 Sponsor: Admin <admin@localhost>
 
+Package: vn.conbangnews.app
+Version: 0.1.4
+Architecture: iphoneos-arm
+Maintainer: Côn Bằng News
+Installed-Size: 5124
+Depends: firmware (>= 5.0)
+Filename: ./vn.conbangnews.app_0.1.4_iphoneos-arm.deb
+Size: 2730900
+MD5sum: 4bfc7a21d82f87166421533b1f9a300f
+SHA1: b363754b7acdf478bb675d430e7a7b1fdd05de60
+SHA256: a5106700a1fc0fa66ab09d0783b2d6a60109a1d186105a38a66f02142678112c
+Section: News
+Description: Doc bao Viet Nam (VnExpress, Tuoi Tre, Thanh Nien, Dan Tri, Nguoi Lao Dong) cho iPhone / iPad iOS 5 - 8. Giao dien kinh, nen toi, luu bai doc offline, link bai bao trong Safari / Tin nhan mo thang trong app.
+Author: Côn Bằng News
+Icon: file:///Applications/CBNews.app/Icon-114.png
+Name: Côn Bằng News
+
 Package: vn.conbangtv.legacy
 Version: 0.6.1
 Architecture: iphoneos-arm
@@ -4538,6 +4673,23 @@ Description: Show a customizable hello alert inside Settings on iOS 5 to 8.
 Author: TomKids
 Name: Đình Lê Say Bye
 
+Package: vn.grammini.app
+Version: 2.0.17
+Architecture: iphoneos-arm
+Maintainer: GramMini
+Installed-Size: 13044
+Depends: firmware (>= 5.0), mobilesubstrate
+Filename: ./vn.grammini.app_2.0.17_iphoneos-arm.deb
+Size: 6376688
+MD5sum: dad32562e2d06a545fbe19c5a26b8f7f
+SHA1: 725da72faec16baa2368c6d8112e41a1d2cef075
+SHA256: 5861714eaa137550dba0d2f0a5eba9d687f586fa5053e9baca4d6d13fb72b718
+Section: Social
+Description: Nhan tin Telegram tren iPhone / iPad iOS 5 / iOS 6 (ung dung khong chinh thuc, dung Telegram API). Co MTProxy, goi thoai.
+Author: GramMini
+Icon: file:///Applications/GramMini.app/Icon@2x.png
+Name: GramMini
+
 Package: vn.grammusic.app
 Version: 1.1.3
 Architecture: iphoneos-arm
@@ -4545,10 +4697,10 @@ Maintainer: GramMusic
 Installed-Size: 7312
 Depends: firmware (>= 5.0), mobilesubstrate, preferenceloader
 Filename: ./vn.grammusic.app_1.1.3_iphoneos-arm.deb
-Size: 3346148
-MD5sum: d4e102a52ad94d650d425657902896c8
-SHA1: 528a7092abf7c07f9bc86af6e9fb39c61f35f2bf
-SHA256: 82f6688127f976b26202ae6d5e0c2884645618f82a06e53db9173d03d3a6ff34
+Size: 3346098
+MD5sum: e1d2af5ae760f9ea17da955504332479
+SHA1: c0bcf87b96cacb5cf8cb9223d13aad16d76b466d
+SHA256: 7261f32bb937e8b34c6af26597442d1db24b35188f518f9d5cb0e81fb4273cf7
 Section: Multimedia
 Description: Nghe nhac Telegram tren iOS 5 / 6: FLAC, loi bai hat, dieu khien tren man hinh khoa (khong chinh thuc)
 Author: GramMusic
