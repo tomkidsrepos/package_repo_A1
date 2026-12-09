@@ -1342,10 +1342,10 @@ Maintainer: himais0giiiin
 Installed-Size: 500
 Depends: mobilesubstrate, preferenceloader
 Filename: ./com.himais0giiiin.twenabler_0.2.1_iphoneos-arm.deb
-Size: 109904
-MD5sum: 8f6e7aa5128d6f9ba4d2dd63e18f0782
-SHA1: fd458267a60ea471260f90cb0559372f38104499
-SHA256: c5952ef4ed6457e5feb945a8ff098730240e524181b6bb548dad487e094ddf88
+Size: 109900
+MD5sum: 177fe103a9f8ba4e3325885fd3a063d2
+SHA1: 2e7b3c21610d4f46e544d0e4c567075df0158841
+SHA256: 04179bbc8d3c0af1832b8dd0b78ce4274aa16ae15dd69a3509310c71a0188640
 Section: Tweaks
 Homepage: https://github.com/himais0giiiin/TweetEnabler
 Description: Restores tweeting, likes and retweets in Twitter for iPhone 7.29.1
@@ -1386,6 +1386,24 @@ Section: Multimedia
 Description: The newly redesigned YouTube for iOS 9.
 Tag: purpose::uikit
 Author: himais0giiiin
+Name: YTNine
+
+Package: com.himais0giiiin.ytnine
+Version: 1.1.3-1
+Architecture: iphoneos-arm
+Maintainer: himais0giiiin
+Installed-Size: 2540
+Depends: firmware (>= 6.0)
+Filename: ./com.himais0giiiin.ytnine_1.1.3-1_iphoneos-arm.deb
+Size: 1060732
+MD5sum: b6c3bc74701f013a5787acc4948a4a6d
+SHA1: d3a4b309a13cd5baa7a650c1fd7d0d3a9cf0c1f9
+SHA256: b2cdbce10723ecfaf0493d9f2878dd49ec566c64bbdd0c82ce7c7b89b96d4920
+Section: Multimedia
+Description: The newly redesigned YouTube for iOS 9.
+Tag: purpose::uikit
+Author: himais0giiiin
+Icon: https://cydia.himais0giiiin.com/icons/ytnine.png
 Name: YTNine
 
 Package: com.hzapptech.tetris-lite
@@ -3417,10 +3435,10 @@ Installed-Size: 7068
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 5.0), firmware (<< 15.0)
 Conflicts: bag.xml.tuberepair
 Filename: ./dev.preloading.tubereplacer_2.0.486_iphoneos-arm.deb
-Size: 2820276
-MD5sum: 99c8926fbd88f15f4627c3d972372766
-SHA1: 6a71b61f01b6e5db28f736791d075273acebedbc
-SHA256: 80169beb7713a610a286e3611c81ba510bca8a6811cca76a17548515e6837dde
+Size: 2820272
+MD5sum: ec0c4d29dd7cdf4c92a2a00f6a919f5c
+SHA1: bd6a934cc36f344d7a8e10bf917836eaa1b12bee
+SHA256: 89858065f53523edca38bc06d3a4e519e74aea8ea5dc5de9130efa5ee5361316
 Section: Tweaks
 Homepage: https://cydia.preloading.dev/depictions/tubereplacer/1.0/
 Description: A fix for YouTube with sign-in. Icon by aidenlovesstuff, original author is preloading
@@ -4623,6 +4641,38 @@ Author: Côn Bằng TV Legacy
 Depiction: https://conbangtvlegacy.github.io/repo/depiction.html
 Icon: file:///Applications/ConBangTV.app/Icon@2x.png
 Name: Côn Bằng TV Legacy
+
+Package: vn.deplaocongnghe.depbattery
+Version: 1.3
+Architecture: iphoneos-arm
+Maintainer: deplaocongnghe.com
+Installed-Size: 392
+Depends: firmware (>= 6.0)
+Filename: ./vn.deplaocongnghe.depbattery_1.3_iphoneos-arm.deb
+Size: 154848
+MD5sum: 4db28f1cb04223a0d62044649478fd4e
+SHA1: 0edd182bf38c1f7fdedae6eef52290d16b265efa
+SHA256: 7aae0af59cbdbcb840b8af82f2e36d599ab81f0b8db6072dc9c3dd63291991c4
+Section: Utilities
+Description: Kiem tra va theo doi pin cho iOS 6: % pin, trang thai sac, do chai, dung luong thiet ke / thuc te (mAh), so lan sac, nhiet do, dien ap, dong dien, bo sac. Ghi lich su pin nen, bieu do, toc do sac / xa, xuat CSV.
+Author: deplaocongnghe.com
+Name: DepBattery
+
+Package: vn.deplaocongnghe.depcheck
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: deplaocongnghe.com
+Installed-Size: 424
+Depends: firmware (>= 6.0), firmware (<< 7.0)
+Filename: ./vn.deplaocongnghe.depcheck_1.0_iphoneos-arm.deb
+Size: 210286
+MD5sum: efc26a1ad6386441c6b66d0df31fecad
+SHA1: f785ef0b1e00f5a4085b1c2650f7f484c12d7df7
+SHA256: 9f8a0573a5bb541e384262f07f64cf99022ec9825e550d5a78a295ac8c9d3783
+Section: Utilities
+Description: Thong tin va kiem dinh may cho iOS 6: so se-ri, IMEI, ngay san xuat, vung ban, kich hoat, pin, bo nho, SIM, baseband; so linh kien goc voi dang lap; cham diem, xuat bao cao.
+Author: deplaocongnghe.com
+Name: DepCheck
 
 Package: vn.deplaocongnghe.depweather
 Version: 1.2.1
