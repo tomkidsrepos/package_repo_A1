@@ -5574,6 +5574,21 @@ Description: Show a customizable hello alert inside Settings on iOS 5 to 8.
 Author: TomKids
 Name: TomKids Say Hi
 
+Package: vn.tomkids.weather27
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Tomkids
+Depends: firmware (>= 6.0)
+Filename: ./vn.tomkids.weather27_1.0.0_iphoneos-arm.deb
+Size: 49032
+MD5sum: 01a25a4c9d8783cd265bf2e130a47b34
+SHA1: 71c0ea49099f83a03d88d4e387523edc13650cfb
+SHA256: 382f70a0384f4fd80e2c807294626ce50bd6fdee44768e3a7fa7a1d76e0d4c5e
+Section: Applications
+Description: Ứng dụng thời tiết kiểu iOS 27 (kính mờ) cho iOS 6, iPhone 4/4s. Dữ liệu Open-Meteo, nhiều thành phố, dự báo theo giờ và 7 ngày.
+Author: Tomkids
+Name: Thời tiết 27
+
 Package: vn.tubemini.float
 Version: 0.8.0
 Architecture: iphoneos-arm
