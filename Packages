@@ -5578,15 +5578,15 @@ Package: vn.tomkids.weather27
 Version: 1.0.0-1+debug
 Architecture: iphoneos-arm
 Maintainer: Tomkids
-Installed-Size: 188
 Depends: firmware (>= 6.0)
 Filename: ./vn.tomkids.weather27_1.0.0_iphoneos-arm.deb
-Size: 48176
-MD5sum: 5789e834e6cb4f93a664953a3ff6766a
-SHA1: 9b8d6e962ab0e44035770b5effaad613fe10af1f
-SHA256: 7be3891d9afcf24a9332559f41755e9e26a44aa40db919e6af30326c47e2b818
+Size: 55008
+MD5sum: 04ce488662d560ec893e451ce8619f11
+SHA1: a3bab293840aeeb4e2ce2b50b134e9d5e481c42f
+SHA256: 33ee9c3979f3eb3003f87be16457c87fd08c95f357a715a49798f97a4ba701ac
 Section: Applications
-Description: Ứng dụng thời tiết kiểu iOS 27 (kính mờ) cho iOS 6, iPhone 4/4s. Dữ liệu Open-Meteo, nhiều thành phố, dự báo theo giờ và 7 ngày.
+Description: Ung dung thoi tiet kieu IOS 27 cho IOS 6
+ Ung dung thoi tiet kieu IOS 27 cho IOS 6
 Author: Tomkids
 Name: Thời tiết 27
 
