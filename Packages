@@ -5579,6 +5579,22 @@ Version: 1.0.0-1+debug
 Architecture: iphoneos-arm
 Maintainer: Tomkids
 Depends: firmware (>= 6.0)
+Filename: ./vn.tomkids.weather27_1.0.0-1+debug_iphoneos-arm.deb
+Size: 55008
+MD5sum: 04ce488662d560ec893e451ce8619f11
+SHA1: a3bab293840aeeb4e2ce2b50b134e9d5e481c42f
+SHA256: 33ee9c3979f3eb3003f87be16457c87fd08c95f357a715a49798f97a4ba701ac
+Section: Applications
+Description: Ung dung thoi tiet kieu IOS 27 cho IOS 6
+ Ung dung thoi tiet kieu IOS 27 cho IOS 6
+Author: Tomkids
+Name: Thời tiết 27
+
+Package: vn.tomkids.weather27
+Version: 1.0.0-1+debug
+Architecture: iphoneos-arm
+Maintainer: Tomkids
+Depends: firmware (>= 6.0)
 Filename: ./vn.tomkids.weather27_1.0.0_iphoneos-arm.deb
 Size: 55008
 MD5sum: 04ce488662d560ec893e451ce8619f11
