@@ -5511,6 +5511,26 @@ Author: Roza
 Icon: file:///Applications/Roza.app/Icon@2x.png
 Name: Roza
 
+Package: vn.tomkids.glass27
+Version: 1.1.1
+Architecture: iphoneos-arm
+Maintainer: Tomkids
+Depends: firmware (>= 6.0), firmware (<< 7.0), mobilesubstrate, preferenceloader, com.kzlvn.lqg27ios6 (>= 1.0.5) | com.kzlvn.lqg27ios6.test (>= 1.0.9.4), winterboard, libactivator, com.a3tweaks.flipswitch
+Conflicts: com.theme27forios6.tweak, vn.tomkids.weather27
+Replaces: com.theme27forios6.tweak, vn.tomkids.weather27
+Provides: com.theme27forios6.tweak, vn.tomkids.weather27
+Filename: ./Tomkids_Glass27_1.1.1_iphoneos-arm.deb
+Size: 20753988
+MD5sum: 240165a8ef64f4d658dbeca3f9497acc
+SHA1: 74d379f7389e45ef7704e6a56f7a8516faf38f18
+SHA256: 2a69edd83cf323089469b907824224d28a4039469464ee0cbdb5a7e3b0842432
+Section: Themes
+Description: Giao diện iOS 27 cho iOS 6 (iPhone 4/4s) kèm ứng dụng Thời tiết 27.
+ Gồm toàn bộ giao diện, màn hình khóa, Control Center, dock kính và thời tiết như bản 1.06, thêm ứng dụng Thời tiết 27 của Tomkids.
+ Dựa trên IOS27 của KzlVN và bản Việt hóa của Pham Van Ninh. Chỉ dùng cá nhân.
+Author: Tomkids
+Name: Tomkids Glass 27
+
 Package: vn.tomkids.repoicon
 Version: 1.0.2
 Architecture: iphoneos-arm
