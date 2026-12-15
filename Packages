@@ -887,6 +887,22 @@ Depiction: http://modmyi.com/info/weepreferenceloader.d.php
 Name: WeePreferenceLoader
 Sponsor: ModMyi.com <http://modmyi.com/forums/index.php?styleid=31>
 
+Package: com.aronsz26.appleidfix
+Version: 1.0~beta2-1
+Architecture: iphoneos-arm
+Maintainer: aronsz26
+Installed-Size: 940
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 7.0)
+Filename: ./com.aronsz26.appleidfix_1.0~beta2-1_iphoneos-arm.deb
+Size: 454804
+MD5sum: d4c6096fe1c0df2f57f762d8f6b25c00
+SHA1: fd8156f0c340f31a667cf011cc254c15233c59f6
+SHA256: 0e1a532f51500df57c50d42b1c5ad52217b81907f45b1e669e18cf9813f5539c
+Section: Tweaks
+Description: Sign in to iCloud, iMessage, Game Center and the App Store again on iOS 6.
+Author: aronsz26
+Name: AppleIDFix Classic
+
 Package: com.autopear.installipa
 Version: 3.4.1-1
 Architecture: iphoneos-arm
