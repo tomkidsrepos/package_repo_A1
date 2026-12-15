@@ -4475,6 +4475,22 @@ Author: Fix by TuanEm
 Icon: http://tomkidss.github.io/cydia/icons/tiktokios6.png
 Name: TikTok Fix
 
+Package: tomkids.youtube1.2.1.fix
+Version: 1.2.1
+Architecture: iphoneos-arm
+Maintainer: Tomkids
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 5.0), firmware (<< 11.0)
+Filename: ./tomkids.youtube1.2.1.fix_1.2.1_iphoneos-arm.deb
+Size: 14385966
+MD5sum: 128fc235ef4fc05f996f89ece22d1b66
+SHA1: 011e1c5e096e1cf74f89047a6e5801ff0aeb2bf7
+SHA256: ebc0613a5dce77da38623e3d7bd3ad7b0de1ce4977799c9bae5ffa5cfd94f248
+Section: Tinh chỉnh
+Description: Cai Youtube 1.2.1 va Tubereplaces 2.1 fix chay nen
+ Cai Youtube 1.2.1 va Tubereplaces 2.1 fix chay nen
+Author: Tomkids
+Name: Tomkids Youtube 1.2.1 Fix chay nen
+
 Package: tomkids.youtube2.0.0
 Version: 2.0.0
 Architecture: iphoneos-arm
